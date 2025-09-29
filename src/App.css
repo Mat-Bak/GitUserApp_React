@@ -1,0 +1,96 @@
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;                
+  align-items: center;          
+  justify-content: center;      
+}
+
+.GitUserApp {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.10);
+  padding: 2rem 2.5rem;
+  text-align: center;
+}
+
+.GitUserApp h1 {
+  color: #2d3436;
+  margin-bottom: 1.5rem;
+}
+
+input[type="text"] {
+  width: 70%;
+  padding: 0.7rem;
+  border: 1px solid #b2bec3;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+  border-color: #0984e3;
+}
+
+.users-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.user-info {
+  background: #f1f2f6;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.07);
+  padding: 1rem 1.5rem;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.15s;
+}
+
+.user-info:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 4px 16px rgba(44, 62, 80, 0.13);
+}
+
+.user-info img {
+  border-radius: 50%;
+  margin-bottom: 0.7rem;
+  border: 2px solid #0984e3;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.user-info h2 {
+  margin: 0.5rem 0 0.3rem 0;
+  font-size: 1.1rem;
+  color: #0984e3;
+}
+
+.user-info a {
+  color: #636e72;
+  text-decoration: none;
+  font-size: 0.95rem;
+  margin-top: 0.3rem;
+  transition: color 0.2s;
+}
+
+.user-info a:hover {
+  color: #0984e3;
+}
+
+p[style*="red"] {
+  margin-top: 1rem;
+  font-weight: bold;
+}
